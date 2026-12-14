@@ -1,4 +1,4 @@
 # Obsidian Google Calendar Sync
 Personal page so that I can connect obsidian to my google calendar.
 
-[Privacy Policy](./privacy.html)
+[Privacy Policy](./privacy.md)
